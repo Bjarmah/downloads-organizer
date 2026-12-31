@@ -1,0 +1,70 @@
+{
+  "downloads_dir": "~/Downloads",
+  "archive_dir_name": "_Archive",
+  "grace_days": 7,
+  "installer_grace_days": 3,
+  "stale_installer_days": 30,
+  "include_directories": false,
+  "route_compressed_separately": true,
+  "detect_duplicates": true,
+  "ignore_extensions": [
+    ".crdownload",
+    ".part",
+    ".tmp",
+    ".opdownload",
+    ".download",
+    ".partial"
+  ],
+  "ignore_names": [
+    "desktop.ini",
+    "Thumbs.db",
+    ".DS_Store"
+  ],
+  "ignore_prefixes": [
+    "~$",
+    "PIN_",
+    "."
+  ],
+  "installer_extensions": [
+    ".exe",
+    ".msi",
+    ".msix",
+    ".msp",
+    ".cab",
+    ".dmg",
+    ".pkg",
+    ".appinstaller"
+  ],
+  "compressed_extensions": [
+    ".zip",
+    ".7z",
+    ".rar",
+    ".tar",
+    ".gz",
+    ".tgz",
+    ".bz2",
+    ".xz"
+  ],
+  "ai": {
+    "enabled": true,
+    "backend": "heuristic",
+    "model": "llama3.2",
+    "base_url": "http://localhost:11434",
+    "timeout_seconds": 20,
+    "min_confidence": 0.70,
+    "route_mode": "weekly_subfolder",
+    "allowed_categories": [
+      "Papers",
+      "Receipts",
+      "Screenshots",
+      "Slides",
+      "Reports",
+      "Code",
+      "Media",
+      "Documents"
+    ],
+    "rename_cryptic_only": true,
+    "max_preview_chars": 1800,
+    "send_images": false
+  }
+}

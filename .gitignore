@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.env
+*.log
+*.tmp
+dist/
+build/
+desktop.ini
+Thumbs.db
+
+# Local personal Windows folder-icon helpers (excluded from open-source package)
+screenshots_config.json
+assets/icons/
+scripts/workspace_icons.py
+scripts/set_folder_icons.py
+scripts/preview_icon_pack.py

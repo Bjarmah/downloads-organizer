@@ -1,0 +1,102 @@
+[
+  {
+    "filename": "2403.12345.pdf",
+    "expected_cryptic": true,
+    "expected_category": "Papers",
+    "title_metadata": "Scaling Vision Transformers with Sparse Attention",
+    "text_excerpt": "Abstract. Vision transformers achieve strong results... Introduction... References... et al."
+  },
+  {
+    "filename": "2501.08821v2.pdf",
+    "expected_cryptic": true,
+    "expected_category": "Papers",
+    "title_metadata": "",
+    "text_excerpt": "arXiv:2501.08821v2\nEfficient Low-Rank Adaptation for Multimodal Agents\nAbstract\nWe propose a methodology..."
+  },
+  {
+    "filename": "document (3).pdf",
+    "expected_cryptic": true,
+    "expected_category": "Receipts",
+    "title_metadata": "",
+    "text_excerpt": "Cloud Hosting Tax Invoice\nOrder #99412\nSubtotal: $42.00\nAmount Paid: $42.00\nBilling Address: London"
+  },
+  {
+    "filename": "download.pdf",
+    "expected_cryptic": true,
+    "expected_category": "Receipts",
+    "title_metadata": "Payment Confirmation - Bookshop",
+    "text_excerpt": "Receipt for Order Number 88210. Total Due: $0.00. Amount Paid: $29.99."
+  },
+  {
+    "filename": "Screenshot 2026-12-01 143022.png",
+    "expected_cryptic": true,
+    "expected_category": "Screenshots",
+    "image_dimensions": [1920, 1080]
+  },
+  {
+    "filename": "image (4).png",
+    "expected_cryptic": true,
+    "expected_category": "Screenshots",
+    "image_dimensions": [2560, 1440]
+  },
+  {
+    "filename": "IMG_20261202_183311.jpg",
+    "expected_cryptic": true,
+    "expected_category": "Media",
+    "image_dimensions": [4032, 3024]
+  },
+  {
+    "filename": "8f4b2c9a-1d3e-4f5a-9b2c-1234567890ab.pptx",
+    "expected_cryptic": true,
+    "expected_category": "Slides",
+    "text_excerpt": "Lecture 4: Convolutional Neural Networks"
+  },
+  {
+    "filename": "untitled.py",
+    "expected_cryptic": true,
+    "expected_category": "Code",
+    "text_excerpt": "import torch\ndef train_step(model, batch):\n    return model(batch)"
+  },
+  {
+    "filename": "a9f3e21b8c7d6e5f4412.pdf",
+    "expected_cryptic": true,
+    "expected_category": "Reports",
+    "title_metadata": "Q4 GPU Utilization Quarterly Report",
+    "text_excerpt": "Executive Summary: This quarterly report analyzes cluster throughput."
+  },
+  {
+    "filename": "scan001.pdf",
+    "expected_cryptic": true,
+    "expected_category": "Documents",
+    "text_excerpt": "Signed tenancy agreement addendum for apartment 4B."
+  },
+  {
+    "filename": "1735112233445.mp4",
+    "expected_cryptic": true,
+    "expected_category": "Media"
+  },
+  {
+    "filename": "MPhil_Thesis_Proposal_v2.pdf",
+    "expected_cryptic": false
+  },
+  {
+    "filename": "Vision_Transformer_Lecture_Notes.pdf",
+    "expected_cryptic": false
+  },
+  {
+    "filename": "Q4_Budget_Forecast_2026.xlsx",
+    "expected_cryptic": false
+  },
+  {
+    "filename": "image_segmentation_benchmark_results.png",
+    "expected_cryptic": false
+  },
+  {
+    "filename": "photo_architecture_diagram_final.jpg",
+    "expected_cryptic": false
+  },
+  {
+    "filename": "pytorch_dataloader_notes.md",
+    "expected_cryptic": false
+  }
+]
